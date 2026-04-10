@@ -1,0 +1,28 @@
+{
+  "name": "local-image-batch-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node ./scripts/run-vitest.mjs run"
+  },
+  "dependencies": {
+    "axios": "1.6.8",
+    "element-plus": "2.7.3",
+    "pinia": "2.3.1",
+    "vue": "3.4.21",
+    "vue-router": "4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "18.19.31",
+    "@vitejs/plugin-vue": "4.6.2",
+    "@vue/test-utils": "2.4.5",
+    "jsdom": "22.1.0",
+    "typescript": "5.4.5",
+    "vite": "4.5.3",
+    "vitest": "0.33.0"
+  }
+}
